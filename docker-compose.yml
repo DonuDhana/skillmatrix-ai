@@ -1,0 +1,23 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: skillmatrix-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: skillmatrix_root_local
+      MYSQL_DATABASE: skillmatrix
+      MYSQL_USER: skillmatrix_user
+      MYSQL_PASSWORD: skillmatrix_local
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-pskillmatrix_root_local"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mysql_data:
+
