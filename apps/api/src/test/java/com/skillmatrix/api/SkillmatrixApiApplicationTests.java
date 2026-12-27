@@ -1,4 +1,4 @@
-package com.skillmatrix_api;
+package com.skillmatrix.api;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
