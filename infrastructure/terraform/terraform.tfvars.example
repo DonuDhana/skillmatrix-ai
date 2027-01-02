@@ -1,0 +1,4 @@
+# Example non-sensitive values; copy to terraform.tfvars for local customization.
+project_name = "skillmatrix-ai"
+environment  = "dev"
+aws_region   = "ap-south-1"

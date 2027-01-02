@@ -1,0 +1,16 @@
+# Terraform working directory and downloaded provider modules.
+.terraform/
+
+# Local state and plan files.
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Terraform crash logs.
+crash.log
+crash.*.log
+
+# Variable files can contain sensitive values; keep the checked-in example.
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
